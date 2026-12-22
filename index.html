@@ -1,0 +1,145 @@
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8.3/dist/teachablemachine-image.min.js"></script><div class="cosmic-bg">
+  <!-- Deep Teal, Navy Blue & Purple Smoke Glows -->
+  <div class="smoke s-top-left"></div>
+  <div class="smoke s-top-right"></div>
+  <div class="smoke s-bottom-left"></div>
+  <div class="smoke s-bottom-right"></div>
+  <div class="smoke s-mid-left"></div>
+
+  <!-- Tiny Twinkling Stars -->
+  <div class="stars"></div>
+
+  <!-- Flowing Musical Staff Lines (SVG) -->
+  <svg class="staff staff-top-right" viewBox="0 0 500 220" fill="none">
+    <path d="M0 190 C150 180, 260 110, 500 10" stroke="url(#staffGrad1)" stroke-width="1.2"/>
+    <path d="M0 202 C155 192, 265 122, 500 22" stroke="url(#staffGrad1)" stroke-width="1.2"/>
+    <path d="M0 214 C160 204, 270 134, 500 34" stroke="url(#staffGrad1)" stroke-width="1.2"/>
+    <path d="M0 226 C165 216, 275 146, 500 46" stroke="url(#staffGrad1)" stroke-width="1.2"/>
+    <path d="M0 238 C170 228, 280 158, 500 58" stroke="url(#staffGrad1)" stroke-width="1.2"/>
+    <defs>
+      <linearGradient id="staffGrad1" x1="0" y1="200" x2="500" y2="20" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#60a5fa" stop-opacity="0"/>
+        <stop offset="0.4" stop-color="#a78bfa" stop-opacity="0.45"/>
+        <stop offset="1" stop-color="#c084fc" stop-opacity="0.1"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <svg class="staff staff-bottom-left" viewBox="0 0 500 220" fill="none">
+    <path d="M0 20 C160 50, 260 130, 500 175" stroke="url(#staffGrad2)" stroke-width="1.2"/>
+    <path d="M0 32 C160 62, 260 142, 500 187" stroke="url(#staffGrad2)" stroke-width="1.2"/>
+    <path d="M0 44 C160 74, 260 154, 500 199" stroke="url(#staffGrad2)" stroke-width="1.2"/>
+    <path d="M0 56 C160 86, 260 166, 500 211" stroke="url(#staffGrad2)" stroke-width="1.2"/>
+    <path d="M0 68 C160 98, 260 178, 500 223" stroke="url(#staffGrad2)" stroke-width="1.2"/>
+    <defs>
+      <linearGradient id="staffGrad2" x1="0" y1="30" x2="500" y2="200" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#c084fc" stop-opacity="0.25"/>
+        <stop offset="0.6" stop-color="#818cf8" stop-opacity="0.3"/>
+        <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Exact Floating Musical Notes & Treble Clef -->
+  <span class="note clef">𝄞</span>
+  <span class="note n-small-top">♪</span>
+  <span class="note n-left-mid">♬</span>
+  <span class="note n-left-low">♫</span>
+  <span class="note n-right-top">♪</span>
+  <span class="note n-right-mid">♫</span>
+  <span class="note n-right-low">♪</span>
+  <span class="note n-right-bot">♬</span>
+  <span class="note n-far-right">♪</span>
+  <span class="sparkle sp1"></span>
+  <span class="sparkle sp2">✦</span>
+</div>
+
+<!-- Main Center Content -->
+<div class="container">
+  <!-- Glowing Soundwave Equalizer -->
+  <div class="equalizer">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- INSTRIQ Logo + Swooshing Orbital Arc -->
+  <div class="logo-wrap">
+    <svg class="swoosh" viewBox="0 0 460 110" fill="none">
+      <path d="M88 55 C20 92, 62 115, 215 80 C340 50, 415 5, 385 10 C370 12, 345 16, 325 18" stroke="url(#swooshGrad)" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M385 10 C402 12, 408 26, 392 40" stroke="#93c5fd" stroke-width="2" stroke-linecap="round"/>
+      <defs>
+        <linearGradient id="swooshGrad" x1="40" y1="90" x2="400" y2="10" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#67e8f9"/>
+          <stop offset="0.5" stop-color="#c4b5fd"/>
+          <stop offset="1" stop-color="#93c5fd"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <span class="sparkle-logo"></span>
+    <h1 class="title">INSTRIQ</h1>
+  </div>
+
+  <!-- Tagline with Horizontal Side Lines -->
+  <div class="tagline-row">
+    <span class="line left"></span>
+    <p class="tagline">Discover the language of music.</p>
+    <span class="line right"></span>
+  </div>
+
+ 
+<!-- Frosted Glass Upload Card -->
+<div class="card">
+  <h2>
+    <span class="star-icon">✦</span>
+    Try <span class="brand-accent">INSTRIQ</span>
+  </h2>
+
+  <p class="subtitle">
+    Upload an instrument image and discover its family.
+  </p>
+
+  <!-- Upload Button -->
+  <label for="imageUpload" class="upload-btn">
+    <svg class="btn-icon" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor"
+      stroke-width="1.8" stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="16" rx="2"/>
+      <circle cx="8.5" cy="9" r="1.5"/>
+      <path d="M21 15l-4.5-4.5L11 16l-2.5-2.5L3 19"/>
+    </svg>
+    <span>Choose an image</span>
+  </label>
+
+  <input
+    type="file"
+    id="imageUpload"
+    accept="image/*"
+    hidden
+  />
+
+  <!-- Image Preview -->
+  <div id="preview" class="preview-box">
+    <svg class="preview-icon" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor"
+      stroke-width="1.5" stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="16" rx="2.5"/>
+      <circle cx="8.5" cy="9" r="1.6"/>
+      <path d="M21 15.5l-4.5-4.5L11 16.5l-2.5-2.5L3 19"/>
+    </svg>
+  </div>
+
+  <!-- AI Prediction Result -->
+  <div id="result" class="result-message">
+    Your result will appear here.
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-row">
+    <span class="line-sm left"></span>
+    <span class="footer-note">Powered by INSTRIQ AI</span>
+    <span class="line-sm right"></span>
+  </div>
+</div>
+</div>
